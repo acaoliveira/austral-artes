@@ -47,3 +47,4 @@
 | 2026-11-27 19h30 | Story vídeo | video-02 (recorte) + foto-20 (D.V. Catena) + card encomenda fim de semana | stories/story-2026-11-27-1930-resposta-mito-encomenda.mp4 | 18134957350884653 |
 | 2026-11-28 11h30 | Carrossel 6 | Unsplash churrasco/cortes + video-01 frame (Gran Sombrero) + foto-07 recorte (Rutini) | feed/feed-2026-11-28-churrasco-1..6.jpg | 17958541623291670 |
 | 2026-11-28 12h | Story imagem | Unsplash cortes fatiados + enquete | stories/story-2026-11-28-1200-qual-corte.jpg | 18128809625021159 |
+| 2026-11-28 19h30 | Story vídeo | Unsplash brasa + video-01 (Gran Sombrero/servindo) + video-05 + card encomenda domingo | stories/story-2026-11-28-1930-churrasco-domingo.mp4 | 17875131804646249 |
