@@ -48,3 +48,4 @@
 | 2026-11-28 11h30 | Carrossel 6 | Unsplash churrasco/cortes + video-01 frame (Gran Sombrero) + foto-07 recorte (Rutini) | feed/feed-2026-11-28-churrasco-1..6.jpg | 17958541623291670 |
 | 2026-11-28 12h | Story imagem | Unsplash cortes fatiados + enquete | stories/story-2026-11-28-1200-qual-corte.jpg | 18128809625021159 |
 | 2026-11-28 19h30 | Story vídeo | Unsplash brasa + video-01 (Gran Sombrero/servindo) + video-05 + card encomenda domingo | stories/story-2026-11-28-1930-churrasco-domingo.mp4 | 17875131804646249 |
+| 2026-11-29 12h | Story imagem | Unsplash janela com chuva + Unsplash massa/queijos/pizza + enquete | stories/story-2026-11-29-1200-quiz-domingo-nublado.jpg | 17877708909639551 |
