@@ -50,3 +50,4 @@
 | 2026-11-28 19h30 | Story vídeo | Unsplash brasa + video-01 (Gran Sombrero/servindo) + video-05 + card encomenda domingo | stories/story-2026-11-28-1930-churrasco-domingo.mp4 | 17875131804646249 |
 | 2026-11-29 12h | Story imagem | Unsplash janela com chuva + Unsplash massa/queijos/pizza + enquete | stories/story-2026-11-29-1200-quiz-domingo-nublado.jpg | 17877708909639551 |
 | 2026-11-29 19h30 | Story vídeo | Unsplash janela com chuva + fotos 05/09/04 (recortes La Linda/Luigi Bosca/La Linda Rosé) + Unsplash massa/queijos/pizza + video-03 + card encomenda dezembro | stories/story-2026-11-29-1930-resposta-domingo-nublado.mp4 | 18001389414020125 |
+| 2026-11-30 12h | Story imagem | composição gráfica Andes + foto-10 (recorte Angélica Zapata) | stories/story-2026-11-30-1200-quiz-chuva-mendoza.jpg | 18203778607389609 |
