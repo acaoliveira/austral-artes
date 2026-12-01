@@ -54,3 +54,4 @@
 | 2026-11-30 19h30 | Story vídeo | gráficos animados Andes/chuva + video-08 (garimpo D.V. Catena/Angélica Zapata) + card encomenda dezembro | stories/story-2026-11-30-1930-resposta-deserto-encomenda.mp4 | 18121704845089988 |
 | 2026-11-30 21h | Story imagem | arte da dona "Caixa fechada" (ajustada) | stories/story-2026-11-30-2100-caixa-fechada.jpg | 18276783154306872 |
 | 2026-12-01 12h | Story imagem | arte da dona "Caixa fechada" (preços) + composição gráfica | stories/story-2026-12-01-1200-caixa-r230.jpg | 18139345501632620 |
+| 2026-12-01 19h | Carrossel 5 | artes da dona "Caixa fechada" (ajustadas) | feed/feed-2026-12-01-caixa-fechada-1..5.jpg | 18119576783028414 |
