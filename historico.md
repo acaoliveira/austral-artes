@@ -53,3 +53,4 @@
 | 2026-11-30 12h | Story imagem | composição gráfica Andes + foto-10 (recorte Angélica Zapata) | stories/story-2026-11-30-1200-quiz-chuva-mendoza.jpg | 18203778607389609 |
 | 2026-11-30 19h30 | Story vídeo | gráficos animados Andes/chuva + video-08 (garimpo D.V. Catena/Angélica Zapata) + card encomenda dezembro | stories/story-2026-11-30-1930-resposta-deserto-encomenda.mp4 | 18121704845089988 |
 | 2026-11-30 21h | Story imagem | arte da dona "Caixa fechada" (ajustada) | stories/story-2026-11-30-2100-caixa-fechada.jpg | 18276783154306872 |
+| 2026-12-01 12h | Story imagem | arte da dona "Caixa fechada" (preços) + composição gráfica | stories/story-2026-12-01-1200-caixa-r230.jpg | 18139345501632620 |
