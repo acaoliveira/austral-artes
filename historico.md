@@ -56,3 +56,4 @@
 | 2026-12-01 12h | Story imagem | arte da dona "Caixa fechada" (preços) + composição gráfica | stories/story-2026-12-01-1200-caixa-r230.jpg | 18139345501632620 |
 | 2026-12-01 19h | Carrossel 5 | artes da dona "Caixa fechada" (ajustadas) | feed/feed-2026-12-01-caixa-fechada-1..5.jpg | 18119576783028414 |
 | 2026-12-01 19h30 | Story vídeo | video-06 (servindo) + tabela animada das caixas (preços da arte da dona) | stories/story-2026-12-01-1930-tabela-caixas.mp4 | 17920583262260853 |
+| 2026-12-02 12h | Story imagem | foto-22 + foto-15 (recortes Rosé/Gran Sombrero) + composição gráfica | stories/story-2026-12-02-1200-termometro-do-lote.jpg | 18162661699507919 |
