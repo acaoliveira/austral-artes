@@ -59,3 +59,4 @@
 | 2026-12-02 12h | Story imagem | foto-22 + foto-15 (recortes Rosé/Gran Sombrero) + composição gráfica | stories/story-2026-12-02-1200-termometro-do-lote.jpg | 18162661699507919 |
 | 2026-12-02 19h30 | Story vídeo | foto-22/18/15 (recortes) + Unsplash costela/frango grelhado/penne/bife + card encomenda fim de semana | stories/story-2026-12-02-1930-um-prato-pra-cada-ponta.mp4 | 18100357400126585 |
 | 2026-12-03 12h | Story imagem | Unsplash mesa de Natal + enquete | stories/story-2026-12-03-1200-quiz-prato-da-ceia.jpg | 17948493579090405 |
+| 2026-12-03 19h | Carrossel 6 | Unsplash mesa/peru/pernil/peixe/carne + fotos 18/19/22/21/23 | feed/feed-2026-12-03-ceia-1..6.jpg | 17923247754463291 |
