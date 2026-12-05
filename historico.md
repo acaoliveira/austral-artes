@@ -64,3 +64,4 @@
 | 2026-12-04 12h | Story imagem | card tipográfico dica dia frio (temperatura Malbec/Rosé) | stories/story-2026-12-04-1200-temperatura-dia-frio.jpg | 18115060991348678 |
 | 2026-12-04 18h | Story vídeo | video-09 + video-05 + video-07 + video-04 + video-08 + foto-21 + card CTA | stories/story-2026-12-04-1800-3-perguntas.mp4 | 18073307624787847 |
 | 2026-12-04 19h30 | Story vídeo | video-01 (Gran Sombrero/tábua) + foto-23 card encomenda fim de semana | stories/story-2026-12-04-1930-sexta-fria-malbec-tabua.mp4 | 18163384552511112 |
+| 2026-12-05 12h | Story imagem | Unsplash taça servida + recortes foto-06/20/17 (trio degustação) | stories/story-2026-12-05-1200-degustacao-em-casa.jpg | 18653365177062926 |
