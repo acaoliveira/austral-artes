@@ -1,5 +1,7 @@
 # Catálogo da base — Austral Co.
 
+> **REGRA DA DONA (desde 05/12/2026, vale até ela mudar):** NADA de enquete, quiz, pergunta para responder ("responde no Direct", "adivinha", "tinto ou rosé?") nem "isto ou aquilo" — em story, feed ou reels. Stories de dica, harmonização, produto, bastidor do garimpo e encomenda.
+
 Material bruto para stories, feed e reels de @australco.br. Fotos em base/fotos/, vídeos em base/videos/.
 Não repetir o mesmo item em menos de 7 dias. Registrar uso em historico.md.
 
