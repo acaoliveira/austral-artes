@@ -66,3 +66,4 @@
 | 2026-12-04 19h30 | Story vídeo | video-01 (Gran Sombrero/tábua) + foto-23 card encomenda fim de semana | stories/story-2026-12-04-1930-sexta-fria-malbec-tabua.mp4 | 18163384552511112 |
 | 2026-12-05 12h | Story imagem | Unsplash taça servida + recortes foto-06/20/17 (trio degustação) | stories/story-2026-12-05-1200-degustacao-em-casa.jpg | 18653365177062926 |
 | 2026-12-05 19h30 | Story vídeo | Unsplash brinde + video-02 (recorte panorâmica) + recortes foto-06/20/17 + card encomenda domingo | stories/story-2026-12-05-1930-degustacao-encomenda.mp4 | 18093043799285926 |
+| 2026-12-06 12h | Story imagem | recortes foto-04/19/07 + Unsplash sushi/almôndegas/costelinha | stories/story-2026-12-06-1200-delivery-de-domingo.jpg | 18126321547949158 |
