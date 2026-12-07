@@ -68,3 +68,4 @@
 | 2026-12-05 19h30 | Story vídeo | Unsplash brinde + video-02 (recorte panorâmica) + recortes foto-06/20/17 + card encomenda domingo | stories/story-2026-12-05-1930-degustacao-encomenda.mp4 | 18093043799285926 |
 | 2026-12-06 12h | Story imagem | recortes foto-04/19/07 + Unsplash sushi/almôndegas/costelinha | stories/story-2026-12-06-1200-delivery-de-domingo.jpg | 18126321547949158 |
 | 2026-12-07 12h | Story imagem | foto-10 (recorte rótulo Angélica Zapata) | stories/story-2026-12-07-1200-ler-o-rotulo.jpg | 18126950378470210 |
+| 2026-12-07 19h30 | Story vídeo | video-03 + foto-13 + card kit/encomenda | stories/story-2026-12-07-1930-miniaturas-kit.mp4 | 18062070008805870 |
