@@ -71,3 +71,4 @@
 | 2026-12-07 19h30 | Story vídeo | video-03 + foto-13 + card kit/encomenda | stories/story-2026-12-07-1930-miniaturas-kit.mp4 | 18062070008805870 |
 | 2026-12-08 12h | Story imagem | Unsplash vinho sendo servido + card tipográfico 3 dicas | stories/story-2026-12-08-1200-taca-bem-servida.jpg | 18127945141935555 |
 | 2026-12-08 19h | Carrossel 6 | foto-02 recorte + fotos 14/20/19/18/22/17/15 + Unsplash vinhedo | feed/feed-2026-12-08-familias-1..6.jpg | 18133493158949461 |
+| 2026-12-08 19h30 | Story vídeo | Unsplash pizzas + foto-22/19 (recortes) + video-04 (Gran Sombrero) + card encomenda | stories/story-2026-12-08-1930-pizza-de-terca.mp4 | 18122332754467229 |
