@@ -69,3 +69,4 @@
 | 2026-12-06 12h | Story imagem | recortes foto-04/19/07 + Unsplash sushi/almôndegas/costelinha | stories/story-2026-12-06-1200-delivery-de-domingo.jpg | 18126321547949158 |
 | 2026-12-07 12h | Story imagem | foto-10 (recorte rótulo Angélica Zapata) | stories/story-2026-12-07-1200-ler-o-rotulo.jpg | 18126950378470210 |
 | 2026-12-07 19h30 | Story vídeo | video-03 + foto-13 + card kit/encomenda | stories/story-2026-12-07-1930-miniaturas-kit.mp4 | 18062070008805870 |
+| 2026-12-08 12h | Story imagem | Unsplash vinho sendo servido + card tipográfico 3 dicas | stories/story-2026-12-08-1200-taca-bem-servida.jpg | 18127945141935555 |
