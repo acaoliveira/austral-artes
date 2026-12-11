@@ -74,3 +74,4 @@
 | 2026-12-08 19h30 | Story vídeo | Unsplash pizzas + foto-22/19 (recortes) + video-04 (Gran Sombrero) + card encomenda | stories/story-2026-12-08-1930-pizza-de-terca.mp4 | 18122332754467229 |
 | 2026-12-09 12h | Story imagem | Unsplash empanadas + foto-18 (recorte La Linda Malbec) | stories/story-2026-12-09-1200-empanada-pede-malbec.jpg | 18137128292493531 |
 | 2026-12-09 19h30 | Story vídeo | Unsplash taça de tinto + cards conta da ceia + foto-08/09 (recortes D.V. Catena/Luigi Bosca) + card encomenda | stories/story-2026-12-09-1930-quantas-garrafas-ceia.mp4 | 18123776959993735 |
+| 2026-12-11 12h | Story imagem | Unsplash mesa árabe/homus/kafta + foto-16 (recorte faixa do lote) | stories/story-2026-12-11-1200-comida-arabe.jpg | 18048995012833684 |
