@@ -76,3 +76,4 @@
 | 2026-12-09 19h30 | Story vídeo | Unsplash taça de tinto + cards conta da ceia + foto-08/09 (recortes D.V. Catena/Luigi Bosca) + card encomenda | stories/story-2026-12-09-1930-quantas-garrafas-ceia.mp4 | 18123776959993735 |
 | 2026-12-11 12h | Story imagem | Unsplash mesa árabe/homus/kafta + foto-16 (recorte faixa do lote) | stories/story-2026-12-11-1200-comida-arabe.jpg | 18048995012833684 |
 | 2026-12-11 19h30 | Story vídeo | video-07 + cards 4 cuidados + card encomenda ceia | stories/story-2026-12-11-1930-ceia-guardar-garrafa.mp4 | 17902541193655011 |
+| 2026-12-12 11h30 | Carrossel 6 | Pexels piscina 11021165 + gráficos + foto-21 (recorte La Linda Rosé) | feed/feed-2026-12-12-rose-de-malbec-1..6.jpg | 18474387562191661 |
