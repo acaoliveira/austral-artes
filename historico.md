@@ -80,3 +80,4 @@
 | 2026-12-12 12h | Story imagem | foto-23 (recortes La Linda Malbec/Rosé) + composição tipográfica | stories/story-2026-12-12-1200-feijoada-pede-vinho.jpg | 18153035917563014 |
 | 2026-12-12 19h30 | Story vídeo | video-01 + video-09 + foto-23 + card encomenda ceia | stories/story-2026-12-12-1930-encomenda-ceia-3-passos.mp4 | 18217693261364527 |
 | 2026-12-13 12h | Story imagem | Pexels risoto 5638527 + foto-19 (Luigi Bosca) | stories/story-2026-12-13-1200-risoto-pede-malbec.jpg | 18111716671964178 |
+| 2026-12-13 19h30 | Story vídeo | video-08 (garimpo) + foto-15 (Gran Sombrero) + card encomenda presente de Natal | stories/story-2026-12-13-1930-presente-de-natal.mp4 | 18114538604350316 |
