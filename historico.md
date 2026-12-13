@@ -79,3 +79,4 @@
 | 2026-12-12 11h30 | Carrossel 6 | Pexels piscina 11021165 + gráficos + foto-21 (recorte La Linda Rosé) | feed/feed-2026-12-12-rose-de-malbec-1..6.jpg | 18474387562191661 |
 | 2026-12-12 12h | Story imagem | foto-23 (recortes La Linda Malbec/Rosé) + composição tipográfica | stories/story-2026-12-12-1200-feijoada-pede-vinho.jpg | 18153035917563014 |
 | 2026-12-12 19h30 | Story vídeo | video-01 + video-09 + foto-23 + card encomenda ceia | stories/story-2026-12-12-1930-encomenda-ceia-3-passos.mp4 | 18217693261364527 |
+| 2026-12-13 12h | Story imagem | Pexels risoto 5638527 + foto-19 (Luigi Bosca) | stories/story-2026-12-13-1200-risoto-pede-malbec.jpg | 18111716671964178 |
