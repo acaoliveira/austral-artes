@@ -81,3 +81,4 @@
 | 2026-12-12 19h30 | Story vídeo | video-01 + video-09 + foto-23 + card encomenda ceia | stories/story-2026-12-12-1930-encomenda-ceia-3-passos.mp4 | 18217693261364527 |
 | 2026-12-13 12h | Story imagem | Pexels risoto 5638527 + foto-19 (Luigi Bosca) | stories/story-2026-12-13-1200-risoto-pede-malbec.jpg | 18111716671964178 |
 | 2026-12-13 19h30 | Story vídeo | video-08 (garimpo) + foto-15 (Gran Sombrero) + card encomenda presente de Natal | stories/story-2026-12-13-1930-presente-de-natal.mp4 | 18114538604350316 |
+| 2026-12-14 19h30 | Story vídeo | video-06 (servindo + miniaturas) + video-02 (rótulos) + foto-06 (recorte Gran Sombrero) + card encomendas fim de ano | stories/story-2026-12-14-1930-amigo-secreto-confra.mp4 | 17922911274493704 |
