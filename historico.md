@@ -84,3 +84,4 @@
 | 2026-12-14 19h30 | Story vídeo | video-06 (servindo + miniaturas) + video-02 (rótulos) + foto-06 (recorte Gran Sombrero) + card encomendas fim de ano | stories/story-2026-12-14-1930-amigo-secreto-confra.mp4 | 17922911274493704 |
 | 2026-12-15 12h | Story imagem | Pexels panetone 29511942 + chocotone 16336319 + foto-22 (La Linda Rosé) + foto-05 (recorte La Linda Malbec) | stories/story-2026-12-15-1200-panetone-pede-vinho.jpg | 18117734846461442 |
 | 2026-12-15 19h | Carrossel 6 | Pexels coxinhas 41416137/pastel 24962986/linguiça 38085020/tábua 20856316 + foto-22/17/20 | feed/feed-2026-12-15-boteco-pede-vinho-1..6.jpg | 18027938435714320 |
+| 2026-12-15 19h30 | Story vídeo | video-03 (miniaturas) + video-04 (Gran Sombrero) + foto-13 card encomendas da ceia | stories/story-2026-12-15-1930-fim-de-noite-da-ceia.mp4 | 18119454532846143 |
