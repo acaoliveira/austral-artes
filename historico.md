@@ -86,3 +86,4 @@
 | 2026-12-15 19h | Carrossel 6 | Pexels coxinhas 41416137/pastel 24962986/linguiça 38085020/tábua 20856316 + foto-22/17/20 | feed/feed-2026-12-15-boteco-pede-vinho-1..6.jpg | 18027938435714320 |
 | 2026-12-15 19h30 | Story vídeo | video-03 (miniaturas) + video-04 (Gran Sombrero) + foto-13 card encomendas da ceia | stories/story-2026-12-15-1930-fim-de-noite-da-ceia.mp4 | 18119454532846143 |
 | 2026-12-16 12h | Story imagem | Pexels chocolate 918327/brownie 2373520 + recortes foto-07 (Rutini) e foto-09 (Luigi Bosca) | stories/story-2026-12-16-1200-chocolate-pede-vinho.jpg | 18139013269739647 |
+| 2026-12-16 19h30 | Story vídeo | cards altitude + foto-10 (recorte Angélica Zapata) + video-05 (garimpo) + card encomendas da ceia (recortes foto-04/08/10) | stories/story-2026-12-16-1930-malbec-de-altitude.mp4 | 17998246887065597 |
