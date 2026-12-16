@@ -85,3 +85,4 @@
 | 2026-12-15 12h | Story imagem | Pexels panetone 29511942 + chocotone 16336319 + foto-22 (La Linda Rosé) + foto-05 (recorte La Linda Malbec) | stories/story-2026-12-15-1200-panetone-pede-vinho.jpg | 18117734846461442 |
 | 2026-12-15 19h | Carrossel 6 | Pexels coxinhas 41416137/pastel 24962986/linguiça 38085020/tábua 20856316 + foto-22/17/20 | feed/feed-2026-12-15-boteco-pede-vinho-1..6.jpg | 18027938435714320 |
 | 2026-12-15 19h30 | Story vídeo | video-03 (miniaturas) + video-04 (Gran Sombrero) + foto-13 card encomendas da ceia | stories/story-2026-12-15-1930-fim-de-noite-da-ceia.mp4 | 18119454532846143 |
+| 2026-12-16 12h | Story imagem | Pexels chocolate 918327/brownie 2373520 + recortes foto-07 (Rutini) e foto-09 (Luigi Bosca) | stories/story-2026-12-16-1200-chocolate-pede-vinho.jpg | 18139013269739647 |
