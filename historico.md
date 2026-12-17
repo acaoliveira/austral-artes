@@ -89,3 +89,4 @@
 | 2026-12-16 19h30 | Story vídeo | cards altitude + foto-10 (recorte Angélica Zapata) + video-05 (garimpo) + card encomendas da ceia (recortes foto-04/08/10) | stories/story-2026-12-16-1930-malbec-de-altitude.mp4 | 17998246887065597 |
 | 2026-12-17 12h | Story imagem | Pexels 7474079 (peixe) + foto-18 (recorte La Linda Malbec) | stories/story-2026-12-17-1200-peixe-pede-tinto.jpg | 18147758938622604 |
 | 2026-12-17 18h | Reels | Pexels 5524007/5850402/14978299/6210762/3171134 + foto-02 (linha 7 rótulos) + card CTA | reels/reels-2026-12-17-4-erros-vinho-na-ceia.mp4 | 18163621981506467 |
+| 2026-12-17 19h | Carrossel 6 | Pexels 12438982 + recortes foto-02 (7 rótulos) | feed/feed-2026-12-17-ordem-dos-vinhos-1..6.jpg | 18424612207081172 |
