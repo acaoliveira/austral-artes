@@ -87,3 +87,4 @@
 | 2026-12-15 19h30 | Story vídeo | video-03 (miniaturas) + video-04 (Gran Sombrero) + foto-13 card encomendas da ceia | stories/story-2026-12-15-1930-fim-de-noite-da-ceia.mp4 | 18119454532846143 |
 | 2026-12-16 12h | Story imagem | Pexels chocolate 918327/brownie 2373520 + recortes foto-07 (Rutini) e foto-09 (Luigi Bosca) | stories/story-2026-12-16-1200-chocolate-pede-vinho.jpg | 18139013269739647 |
 | 2026-12-16 19h30 | Story vídeo | cards altitude + foto-10 (recorte Angélica Zapata) + video-05 (garimpo) + card encomendas da ceia (recortes foto-04/08/10) | stories/story-2026-12-16-1930-malbec-de-altitude.mp4 | 17998246887065597 |
+| 2026-12-17 12h | Story imagem | Pexels 7474079 (peixe) + foto-18 (recorte La Linda Malbec) | stories/story-2026-12-17-1200-peixe-pede-tinto.jpg | 18147758938622604 |
