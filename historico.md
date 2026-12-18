@@ -92,3 +92,4 @@
 | 2026-12-17 19h | Carrossel 6 | Pexels 12438982 + recortes foto-02 (7 rótulos) | feed/feed-2026-12-17-ordem-dos-vinhos-1..6.jpg | 18424612207081172 |
 | 2026-12-17 19h30 | Story vídeo | Pexels 8775167 (sem rótulo) + 4 passos animados + card CTA ceia | stories/story-2026-12-17-1930-abrir-sem-drama.mp4 | 18204418069387598 |
 | 2026-12-18 12h | Story imagem | Pexels 2702674 (hambúrguer) + foto-04 (recorte La Linda Rosé) | stories/story-2026-12-18-1200-hamburguer-pede-rose.jpg | 18102514544558682 |
+| 2026-12-18 19h30 | Story vídeo | video-07 (rótulos na grama) + foto-11 (recorte miniaturas) + card encomendas da ceia | stories/story-2026-12-18-1930-ultimo-fds-antes-do-natal.mp4 | 18450748429176759 |
