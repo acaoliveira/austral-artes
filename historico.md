@@ -91,3 +91,4 @@
 | 2026-12-17 18h | Reels | Pexels 5524007/5850402/14978299/6210762/3171134 + foto-02 (linha 7 rótulos) + card CTA | reels/reels-2026-12-17-4-erros-vinho-na-ceia.mp4 | 18163621981506467 |
 | 2026-12-17 19h | Carrossel 6 | Pexels 12438982 + recortes foto-02 (7 rótulos) | feed/feed-2026-12-17-ordem-dos-vinhos-1..6.jpg | 18424612207081172 |
 | 2026-12-17 19h30 | Story vídeo | Pexels 8775167 (sem rótulo) + 4 passos animados + card CTA ceia | stories/story-2026-12-17-1930-abrir-sem-drama.mp4 | 18204418069387598 |
+| 2026-12-18 12h | Story imagem | Pexels 2702674 (hambúrguer) + foto-04 (recorte La Linda Rosé) | stories/story-2026-12-18-1200-hamburguer-pede-rose.jpg | 18102514544558682 |
