@@ -20,7 +20,7 @@ Miniaturas: Jägermeister, Absolut (Vanilia, Peach, Raspberri, Original), Chivas
 | foto-04 a foto-10 | Artes feed individuais de cada rótulo (Rosé, La Linda, Sombrero, Rutini, D.V. Catena, Luigi Bosca, Angélica Zapata) | já postadas — base para carrossel "conheça o lote" |
 | foto-11 | Arte story Miniaturas | já postada |
 | foto-12 | Arte story "Chegou o lote" | já postada |
-| foto-13 | Miniaturas + Angélica Zapata na grama (foto crua) | story/feed miniaturas |
+| foto-13 | Miniaturas na grama (foto crua) | story/feed miniaturas |
 | foto-14 | Angélica Zapata Malbec Alta em pé na grama (crua) — NÃO são miniaturas | story/feed rótulo |
 | foto-15 | Gran Sombrero Malbec na grama (crua) | story/feed rótulo |
 | foto-16 | Arte story "Já garantiu o vinho do fim de semana?" com faixa R$ 80 a R$ 200 | já postada — referência de faixa de preço |
