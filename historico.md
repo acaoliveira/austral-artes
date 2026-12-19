@@ -94,3 +94,4 @@
 | 2026-12-18 12h | Story imagem | Pexels 2702674 (hambúrguer) + foto-04 (recorte La Linda Rosé) | stories/story-2026-12-18-1200-hamburguer-pede-rose.jpg | 18102514544558682 |
 | 2026-12-18 19h30 | Story vídeo | video-07 (rótulos na grama) + foto-11 (recorte miniaturas) + card encomendas da ceia | stories/story-2026-12-18-1930-ultimo-fds-antes-do-natal.mp4 | 18450748429176759 |
 | 2026-12-19 11h30 | Carrossel 6 | Pexels 2491273/769289/410648/6210876/323682 + recortes foto-23 (Gran Sombrero/Rutini/Rosé/linha dos 7) + foto-14 (Angélica Zapata) | feed/feed-2026-12-19-churrasco-de-natal-1..6.jpg | 18137114275865066 |
+| 2026-12-19 12h | Story imagem | recortes foto-23 (La Linda Malbec/Rosé) + composição tipográfica "vinho na praia" | stories/story-2026-12-19-1200-vinho-na-praia.jpg | 17929421991450176 |
