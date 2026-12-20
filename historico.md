@@ -97,3 +97,4 @@
 | 2026-12-19 12h | Story imagem | recortes foto-23 (La Linda Malbec/Rosé) + composição tipográfica "vinho na praia" | stories/story-2026-12-19-1200-vinho-na-praia.jpg | 17929421991450176 |
 | 2026-12-19 19h30 | Story vídeo | video-09 (caixas garimpo) + video-01 (Gran Sombrero/tábua) + foto-23 card encomendas da ceia | stories/story-2026-12-19-1930-do-garimpo-a-ceia.mp4 | 18193131433423944 |
 | 2026-12-20 12h | Story imagem | Unsplash 1574894709920 (lasanha) + foto-08 (recorte garrafa D.V. Catena) | stories/story-2026-12-20-1200-lasanha-de-domingo.jpg | 18068298212636111 |
+| 2026-12-20 19h30 | Story vídeo | Unsplash 1553361371 (vinho sendo servido, sem rótulo) + cards decantar + video-08 (garimpo) + foto-21 card encomenda Natal | stories/story-2026-12-20-1930-decantar-guia-rapido.mp4 | 18663025192049139 |
