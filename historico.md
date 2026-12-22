@@ -102,3 +102,4 @@
 | 2026-12-21 19h30 | Story vídeo | Pexels 5779183 (mesa de Natal) + card regra da ceia + recortes foto-19 (Luigi Bosca) e foto-15 (Gran Sombrero) + video-06 (servindo) + card encomendas de Natal | stories/story-2026-12-21-1930-ceia-pede-malbec.mp4 | 18124130140966535 |
 | 2026-12-22 12h | Story imagem | card tipográfico checklist + foto-16 (recorte linha dos 7) | stories/story-2026-12-22-1200-checklist-ceia.jpg | 17905304448610830 |
 | 2026-12-22 19h | Carrossel 6 | Pexels 4997810/19302573/8113035/5305427/28976233 + recortes foto-22/05/06 + frames video-02 (D.V. Catena, Rutini) + foto-12 | feed/feed-2026-12-22-sobras-da-ceia-1..6.jpg | 18042143909851879 |
+| 2026-12-22 19h30 | Story vídeo | video-02 (Angélica Zapata 2022 / La Linda) + cards safra 2025 x 2022 + card encomenda ceia | stories/story-2026-12-22-1930-safra-no-rotulo.mp4 | 18000642131843256 |
