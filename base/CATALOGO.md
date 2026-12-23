@@ -45,3 +45,10 @@ Miniaturas: Jägermeister, Absolut (Vanilia, Peach, Raspberri, Original), Chivas
 Contatos: WhatsApp (41) 98477-2510 · @australco.br · entrega em Curitiba.
 Preço PERMITIDO na Austral (faixa já usada: R$ 80 a R$ 200). Preço individual de rótulo só se a dona informar — nunca inventar.
 Banco de imagens: o ambiente não acessa Unsplash/Pexels; usar montagens com o material da base (Pillow/ffmpeg) e fundos gráficos da marca.
+
+## Pautas pedidas pela dona (usar nos próximos posts e marcar aqui quando usar)
+
+- **[pendente — pedida em 23/12/2026] Mito do fundo da garrafa (a cavidade no fundo, "punt").**
+  Mito: "quanto mais fundo o fundo, melhor/mais caro o vinho" — NÃO é verdade; a profundidade não indica qualidade (hoje é mais estética/marketing).
+  Por que existe: herança do vidro soprado (a garrafa ficava em pé e sem ponta cortante no fundo); deixa a garrafa mais resistente (essencial no espumante, pela pressão); ajuda a juntar o sedimento no canto; tem quem sirva com o polegar ali.
+  Formato sugerido: carrossel de feed (mito → verdade → 3 motivos → "o que realmente diz a qualidade: procedência, safra, quem fez" → lote R$ 80 a R$ 200 + CTA) ou reels de quinta com gancho "Garrafa com fundo fundo é vinho melhor?". Usar garrafa real do lote (de lado/fundo) na arte.
