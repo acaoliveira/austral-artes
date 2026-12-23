@@ -104,3 +104,4 @@
 | 2026-12-22 19h | Carrossel 6 | Pexels 4997810/19302573/8113035/5305427/28976233 + recortes foto-22/05/06 + frames video-02 (D.V. Catena, Rutini) + foto-12 | feed/feed-2026-12-22-sobras-da-ceia-1..6.jpg | 18042143909851879 |
 | 2026-12-22 19h30 | Story vídeo | video-02 (Angélica Zapata 2022 / La Linda) + cards safra 2025 x 2022 + card encomenda ceia | stories/story-2026-12-22-1930-safra-no-rotulo.mp4 | 18000642131843256 |
 | 2026-12-23 12h | Story imagem | Unsplash photo-1600673177531 (taça de tinto, sem rótulo) + card 3 passos girar a taça | stories/story-2026-12-23-1200-girar-a-taca.jpg | 18662429365020733 |
+| 2026-12-23 19h30 | Story vídeo | video-04 (Gran Sombrero na mão) + video-03 (miniaturas) + card encomenda ceia 'Peça hoje' | stories/story-2026-12-23-1930-ceia-e-amanha.mp4 | 17921445948661349 |
