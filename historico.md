@@ -106,3 +106,4 @@
 | 2026-12-23 12h | Story imagem | Unsplash photo-1600673177531 (taça de tinto, sem rótulo) + card 3 passos girar a taça | stories/story-2026-12-23-1200-girar-a-taca.jpg | 18662429365020733 |
 | 2026-12-23 19h30 | Story vídeo | video-04 (Gran Sombrero na mão) + video-03 (miniaturas) + card encomenda ceia 'Peça hoje' | stories/story-2026-12-23-1930-ceia-e-amanha.mp4 | 17921445948661349 |
 | 2026-12-24 11h30 | Carrossel 6 | ilustrações garrafa (fundo raso x fundo) + foto-10 (recorte Angélica Zapata) + lista 7 rótulos — pauta mito do fundo da garrafa | feed/feed-2026-12-24-mito-fundo-da-garrafa-1..6.jpg | 18386016283213416 |
+| 2026-12-24 12h | Story imagem | foto-18 (La Linda Malbec) + card tipográfico relógio do vinho | stories/story-2026-12-24-1200-relogio-do-vinho.jpg | 18022886672743273 |
