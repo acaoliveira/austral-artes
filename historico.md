@@ -109,3 +109,4 @@
 | 2026-12-24 12h | Story imagem | foto-18 (La Linda Malbec) + card tipográfico relógio do vinho | stories/story-2026-12-24-1200-relogio-do-vinho.jpg | 18022886672743273 |
 | 2026-12-24 19h30 | Story vídeo | Pexels 12438982 (taça mesa de Natal, sem rótulo) + Cruz do Sul animada + card encomendas do Réveillon | stories/story-2026-12-24-1930-feliz-natal.mp4 | 18040235798666415 |
 | 2026-12-26 11h30 | Carrossel 6 | Pexels 3487715/2491286/725991/299348 + composição lentilhas + recortes foto-23 (La Linda Malbec/Luigi Bosca/La Linda Rosé/D.V. Catena/linha dos 7) | feed/feed-2026-12-26-cardapio-da-virada-1..6.jpg | 18109107632034140 |
+| 2026-12-26 12h | Story imagem | foto-14 (Angélica Zapata) + card onde guardar no verão | stories/story-2026-12-26-1200-onde-guardar-no-verao.jpg | 18134524231893347 |
