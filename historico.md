@@ -113,3 +113,4 @@
 | 2026-12-26 19h30 | Story vídeo | foto-13 (miniaturas) + video-05 (garimpo) + card encomendas do Réveillon — reaproveitado de 25/12 | stories/story-2026-12-25-1930-reveillon-encomenda.mp4 | 18118398638620050 |
 | 2026-12-27 12h | Story imagem | Unsplash photo-1579871494447 (sushi, sem rótulo) + foto-04 (recorte La Linda Rosé) | stories/story-2026-12-27-1200-sushi-pede-rose.jpg | 18026230424953702 |
 | 2026-12-27 19h30 | Story vídeo | video-01 (Gran Sombrero) + video-07 (rótulos) pares queijo/salame + video-09 (garimpo Foz) + card encomenda Réveillon | stories/story-2026-12-27-1930-tabua-da-virada.mp4 | 18150293416609951 |
+| 2026-12-28 12h | Story imagem | foto-17 (recorte Rutini) + card curiosidade rolha | stories/story-2026-12-28-1200-cheirar-a-rolha.jpg | 18093142133317248 |
