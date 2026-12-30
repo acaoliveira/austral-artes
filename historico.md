@@ -115,3 +115,4 @@
 | 2026-12-27 19h30 | Story vídeo | video-01 (Gran Sombrero) + video-07 (rótulos) pares queijo/salame + video-09 (garimpo Foz) + card encomenda Réveillon | stories/story-2026-12-27-1930-tabua-da-virada.mp4 | 18150293416609951 |
 | 2026-12-28 12h | Story imagem | foto-17 (recorte Rutini) + card curiosidade rolha | stories/story-2026-12-28-1200-cheirar-a-rolha.jpg | 18093142133317248 |
 | 2026-12-28 19h30 | Story vídeo | video-08 (garimpo) + 3 dicas + recortes foto-15/19/20 + card encomenda Réveillon | stories/story-2026-12-28-1930-virada-na-casa-de-alguem.mp4 | 18071971268632938 |
+| 2026-12-30 12h | Story imagem | foto-05 (recorte La Linda Malbec) + cacho ilustrado 12 uvas | stories/story-2026-12-30-1200-12-uvas-meia-noite.jpg | 17982776010152088 |
