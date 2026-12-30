@@ -116,3 +116,4 @@
 | 2026-12-28 12h | Story imagem | foto-17 (recorte Rutini) + card curiosidade rolha | stories/story-2026-12-28-1200-cheirar-a-rolha.jpg | 18093142133317248 |
 | 2026-12-28 19h30 | Story vídeo | video-08 (garimpo) + 3 dicas + recortes foto-15/19/20 + card encomenda Réveillon | stories/story-2026-12-28-1930-virada-na-casa-de-alguem.mp4 | 18071971268632938 |
 | 2026-12-30 12h | Story imagem | foto-05 (recorte La Linda Malbec) + cacho ilustrado 12 uvas | stories/story-2026-12-30-1200-12-uvas-meia-noite.jpg | 17982776010152088 |
+| 2026-12-30 19h30 | Story vídeo | video-06 (servindo + caixas garimpo, recorte sem texto) + foto-16 (recorte linha dos 7) + card obrigado 2026 + card encomendas da virada | stories/story-2026-12-30-1930-obrigado-2026-encomenda.mp4 | 18179697499393272 |
